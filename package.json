@@ -1,0 +1,24 @@
+{
+  "name": "forrorandi-ai-backend",
+  "version": "1.0.0",
+  "description": "ForroRandi + Aenix audit backend with OpenAI auto-replies and credit topups (SumUp)",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lts.1",
+    "nodemailer": "^6.9.14",
+    "openai": "^4.0.0",
+    "google-auth-library": "^9.15.0",
+    "stripe": "^14.25.0"
+  }
+}
